@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "moment": "^2.30.1",
+    "sweetalert2": "^11.17.2"
+  }
+}

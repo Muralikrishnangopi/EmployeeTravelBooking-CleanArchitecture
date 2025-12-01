@@ -1,0 +1,57 @@
+.ctr {
+  background-color: #e6ecf1;
+  padding-bottom: 6px;
+}
+
+.form-astrik {
+  color: red;
+}
+
+.form-label {
+  color: rgb(24, 25, 26);
+}
+
+.text-danger {
+  font-size: 12px;
+}
+
+/* Ensures error message space is always reserved */
+.error-message {
+  display: block;
+  height: 16px;
+  font-size: 12px;
+  line-height: 16px;
+  margin-top: 2px;
+}
+
+.form-control {
+  height: 40px;
+  padding: 8px;
+}
+
+.col-4 {
+  max-width: 400px;
+  text-align: left;
+}
+
+.row {
+  margin-bottom: 10px;
+}
+
+/* Button alignment */
+button[type='submit'] {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+/* Responsive Design */
+@media (max-width: 767px) {
+  .col-12 {
+    max-width: 100%;
+  }
+  button[type='submit'] {
+    width: 100%;
+  }
+}

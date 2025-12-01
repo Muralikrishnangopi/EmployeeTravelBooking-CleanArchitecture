@@ -1,0 +1,6 @@
+@EmployeeTravelBooking.Api_HostAddress = http://localhost:5137
+
+GET {{EmployeeTravelBooking.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

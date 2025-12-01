@@ -1,0 +1,90 @@
+<div class="d-flex flex-column align-items-center p-8 main-container">
+  <div class="w-90">
+    <!-- Filter Section -->
+    <div class="travel-filter mb-4" *ngIf="travelHistory">
+      <button
+        class="filter-button"
+        [ngClass]="{ active: travelInFilter === 'All' }"
+        (click)="travelInFilter = 'All'; applyFilter()"
+      >
+        All
+      </button>
+
+      <button
+        class="filter-button"
+        [ngClass]="{ active: travelInFilter.toLocaleLowerCase() === 'international' }"
+        (click)="travelInFilter = 'International'; applyFilter()"
+      >
+        International
+      </button>
+
+      <button
+        class="filter-button"
+        [ngClass]="{ active: travelInFilter.toLocaleLowerCase() === 'domestic' }"
+        (click)="travelInFilter = 'Domestic'; applyFilter()"
+      >
+        Domestic
+      </button>
+    </div>
+
+    <!-- Table Section -->
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered">
+        <thead>
+          <tr>
+            <th>Destination</th>
+            <th>Travel ID</th>
+            <th>Employee ID</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody *ngIf="filteredTravelHistory">
+          <tr *ngFor="let travel of filteredTravelHistory">
+            <td>{{ travel.destination }}</td>
+            <td>{{ travel.id }}</td>
+            <td>{{ travel.employeeId }}</td>
+            <td>
+              <span class="status-badge" [ngClass]="{
+                'status-approved': travel.status === 'Approved',
+                'status-rejected': travel.status === 'Rejected',
+                'status-pending': travel.status === 'Pending'
+              }">{{ travel.status }}</span>
+            </td>
+            <td>
+              <button class="btn btn-info btn-sm" (click)="openModal(travel)">View Details</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- No Data Message -->
+    <div class="no-data-message" style="text-align: center;" *ngIf="filteredTravelHistory?.length === 0">
+      No Travel Request History found
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" [class.show]="showModal" tabindex="-1" role="dialog" *ngIf="showModal">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Travel Details</h5>
+          <button type="button" class="btn-close" (click)="closeModal()"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Travel ID:</strong> {{ selectedTravel?.id }}</p>
+          <p><strong>Destination:</strong> {{ selectedTravel?.destination }}</p>
+          <p><strong>Employee ID:</strong> {{ selectedTravel?.employeeId }}</p>
+          <p><strong>Start Date:</strong> {{ selectedTravel?.startDate | parsedate }}</p>
+          <p><strong>End Date:</strong> {{ selectedTravel?.endDate | parsedate }}</p>
+          <p><strong>Approved Date:</strong> {{ selectedTravel?.approvedDate | parsedate }}</p>
+          <p><strong>Client:</strong> {{ selectedTravel?.client }}</p>
+          <p><strong>Travel In:</strong> {{ selectedTravel?.travelIn }}</p>
+          <p><strong>Status:</strong> {{ selectedTravel?.status }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,29 @@
+ /* Header Styles */
+ header {
+    background-color: #00509e;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  header nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+  }
+  
+  header nav a:hover,
+  header nav a.active {
+    color: #ffdd57;
+    text-decoration: underline;
+    font-weight: bold;
+  }
+@media (max-width: 768px) {
+    header nav a {
+      display: block;
+      margin: 10px 0;
+    }
+}

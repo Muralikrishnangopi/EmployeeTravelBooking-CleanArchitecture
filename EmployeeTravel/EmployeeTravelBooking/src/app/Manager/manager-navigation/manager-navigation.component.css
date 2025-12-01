@@ -1,0 +1,155 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #c4d2d4;
+  color: rgb(23, 21, 21);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+  height: 65px;
+  z-index: 10;
+}
+ 
+nav img {
+  width: 130px;
+  background-size: contain;
+  object-fit: contain;
+ 
+}
+ 
+/* Notification button styles */
+.notification-icon {
+ 
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  position: absolute;
+  right: 10px; /* Adjust spacing from the right edge */
+ 
+  font-size: 25px;
+  cursor: pointer;
+  margin-right: 100px; /* Space between notification and sidebar */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+ 
+.notification-icon:hover {
+  transform: scale(1.2);
+  color: #0b0b0a;
+}
+ 
+ .btn-color 
+ {     
+  background-color: red;        
+  color: white;            /* Text color */
+  padding: 10px 20px;             
+  border: none;             
+  border-radius: 5px; 
+  cursor: pointer; 
+}
+ 
+
+
+
+
+nav i {
+  position: absolute;
+  right: 25px;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+ 
+nav i:hover {
+  transform: scale(1.2);
+  color: #44afed;
+}
+ 
+nav i:hover {
+  transform: scale(1.2);
+  color: #0b0b0a;
+}
+ 
+/* SIDEBAR STYLES */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100%;
+  /* background: linear-gradient(to bottom, #1e3c72, #2a5298); */
+  background-color:#005f73;
+  border-radius: 10px;
+ 
+  box-shadow: -5px 0 10px rgba(0, 0, 0, 0.3);
+  color: white;
+  overflow-y: auto;
+  transition: right 0.4s ease-in-out, opacity 0.4s;
+  opacity: 0.9;
+  z-index: 9;
+}
+ 
+.sidebar.active {
+  right: 0;
+  opacity: 1;
+}
+ 
+.sidebar .menu {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+ 
+.sidebar .menu-item {
+  margin: 15px 0;
+  text-align: center;
+}
+ 
+ 
+.sidebar .menu-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 12px 20px;
+  color: rgb(246, 243, 243);
+  font-size: 20px;
+  border-radius: 30px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  margin: 5px 10px;
+}
+ 
+.sidebar .menu-link:hover {
+  background-color: rgba(84, 83, 83, 0.2);
+  transform: scale(1.05);
+}
+ 
+.menu-icon {
+  margin-right: 10px;
+  font-size: 20px;
+}
+ 
+/* NAV-BOTTOM STYLES */
+.nav-bottom {
+  background-color: #f7fafc;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #4a5568;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+ 
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+  nav img {
+    width: 120px;
+  }
+ 
+  .sidebar {
+    width: 240px;
+  }
+ 
+  .sidebar .menu-link {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,81 @@
+<div *ngIf="TravelPendings && !TravelDetail">
+  <div class="container mt-4">
+    <h2 class="mb-4 text-center text-primary">Employee Travel Requests</h2>
+    <!-- Add a scrollable container for the table -->
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered table-hover">
+        <thead class="bg-info text-white">
+          <tr>
+            <th>Full Name</th>
+            <th>Travel ID</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Destination</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody *ngIf="TravelPendings.length > 0">
+          <tr *ngFor="let request of TravelPendings">
+            <td>{{ request.fullName }}</td>
+            <td>{{ request.id }}</td>
+            <td>{{ request.startDate | parsedate }}</td>
+            <td>{{ request.endDate | parsedate }}</td>
+            <td>{{ request.destination }}</td>
+            <td>
+              <button class="btn btn-primary btn-sm" (click)="ShowDetails(request)">Details</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div *ngIf="TravelPendings.length === 0" class="no-records text-center text-danger">
+      No Travel Records Found
+    </div>
+  </div>
+</div>
+
+<!-- Travel Request Detail Section -->
+<div class="container mt-4 " *ngIf="TravelDetail">
+  <div class="card shadow detail-card">
+    <h3 class="text-center mb-4 text-primary">Travel Request Details</h3>
+    <div class="row">
+      <!-- Left Column -->
+      <div class="col-md-4 left-column">
+        <div class="detail-item">
+          <strong>Travel ID:</strong> {{ TravelDetail.id }}
+        </div>
+        <div class="detail-item">
+          <strong>Full Name:</strong> {{ TravelDetail.fullName }}
+        </div>
+        <div class="detail-item">
+          <strong>Start Date:</strong> {{ TravelDetail.startDate | parsedate }}
+        </div>
+        <div class="detail-item">
+          <strong>End Date:</strong> {{ TravelDetail.endDate | parsedate }}
+        </div>
+        <div class="detail-item">
+          <strong>Client:</strong> {{ TravelDetail.client }}
+        </div>
+      </div>
+      <!-- Right Column -->
+      <div class="col-md-4">
+        <div class="detail-item">
+          <strong>Origin:</strong> {{ TravelDetail.origin }}
+        </div>
+        <div class="detail-item">
+          <strong>Destination:</strong> {{ TravelDetail.destination }}
+        </div>
+        <div class="detail-item">
+          <strong>Purpose:</strong> {{ TravelDetail.purpose }}
+        </div>
+        <div class="detail-item">
+          <strong>Status:</strong> {{ TravelDetail.status }}
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <button class="btn btn-success mr-2" (click)="acceptRequest()">Accept</button>
+      <button class="btn btn-danger" (click)="rejectRequest()">Reject</button>
+    </div>
+  </div>
+</div>

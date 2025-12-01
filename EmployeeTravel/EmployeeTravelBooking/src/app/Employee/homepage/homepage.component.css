@@ -1,0 +1,280 @@
+/* General Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f3f4f6;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Card Styles */
+.card {
+  background: #ffffff;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.profile-card {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.profile-icon {
+  background-color: #005f73;
+  color: #ffffff;
+  width: 100px;
+  height: 100px;
+  line-height: 100px;
+  border-radius: 50%;
+  margin: 0 auto;
+  font-size: 50px;
+}
+
+/* Titles and Buttons */
+.section-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #005f73;
+}
+
+.btn-primary {
+  background-color: #005f73;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #023047;
+  transform: translateY(-2px);
+}
+
+/* Table Styles */
+.table {
+  width: 100%;
+  margin-top: 15px;
+  background: #ffffff;
+}
+
+.table th {
+  background-color: #005f73;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-weight: 600;
+}
+
+.table td {
+  padding: 10px;
+  text-align: center;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(0, 0, 0, 0.03);
+}
+
+.table-bordered th,
+.table-bordered td {
+  border: 1px solid #dee2e6;
+}
+
+/* Status Styles */
+.status-approved {
+  background-color: #28a745;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-pending {
+  background-color: #ffc107;
+  color: #333;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-rejected {
+  background-color: #dc3545;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .card-body {
+    text-align: center;
+  }
+
+  .btn-primary {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .table {
+    font-size: 14px;
+  }
+}
+/* Status Badge Styles */
+.status-badge {
+  display: inline-block;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.status-badge:hover {
+  transform: scale(1.1);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Approved Status */
+.status-approved {
+  background-color: #28a745; /* Green */
+}
+
+/* Pending Status */
+.status-pending {
+  background-color: #ffc107; /* Yellow */
+  color: #333;
+}
+
+/* Rejected Status */
+.status-rejected {
+  background-color: #dc3545; /* Red */
+}
+
+/* Animation for Adding or Updating Status */
+@keyframes statusFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.status-badge {
+  animation: statusFadeIn 0.3s ease;
+}
+/* General Animations */
+.animate-slide-in {
+  animation: slideIn 0.8s ease-out;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-in;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.8s ease-out;
+}
+
+.animate-bounce {
+  animation: bounce 1.5s infinite ease-in-out;
+}
+
+/* Slide-in from Left Animation */
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Slide-up Animation */
+@keyframes slideUp {
+  from {
+    transform: translateY(50%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Bounce Animation */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Profile Card Enhancements */
+.profile-card {
+  animation: slideIn 0.8s ease-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Button Hover Effects */
+.btn-primary {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #023047;
+  transform: scale(1.1);
+}
+
+/* Table Row Hover Effects */
+.table tbody tr:hover {
+  animation: highlight 0.3s ease-in-out;
+  background-color: rgba(0, 95, 115, 0.1) !important;
+}
+
+@keyframes highlight {
+  from {
+    background-color: transparent;
+  }
+  to {
+    background-color: rgba(0, 95, 115, 0.1);
+  }
+}

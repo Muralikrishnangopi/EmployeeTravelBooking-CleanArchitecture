@@ -1,0 +1,23 @@
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    align-items: center;
+    justify-items: center;
+  }
+
+.card{
+  width: 750px;
+}
+.center-button{
+  display: flex;
+  justify-content:space-evenly;
+
+}
+@media (max-width : 768px) {
+  .form-container{
+    margin-left: 0;
+  }
+    .card{
+      width: 100vw;
+    }
+}

@@ -1,0 +1,33 @@
+<div class="header">
+    <!-- Left Side -->
+    <div class="left-side">
+      <a href="/home" class="header-link"><i class="fa fa-home"></i> Home</a>
+      <a href="/about" class="header-link"><i class="fa fa-info-circle"></i> About</a>
+    </div>
+  
+    <!-- Right Side -->
+    <div class="right-side">
+      <div class="dropdown">
+        <button class="dropbtn">
+          <i class="fa fa-user"></i> Login
+        </button>
+        <div class="dropdown-content">
+          <a href="/login">Login</a>
+          <a href="/register">Register</a>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Hamburger Menu (for small screens) -->
+    <div class="hamburger-menu" (click)="toggleMenu()">
+      <i class="fa fa-bars"></i>
+    </div>
+  </div>
+  
+  <!-- Mobile Menu (conditionally shown) -->
+  <div *ngIf="isMenuOpen" class="mobile-menu">
+    <a href="/home" class="header-link">Home</a>
+    <a href="/about" class="header-link">About</a>
+    <a href="/login" class="header-link">Login</a>
+  </div>
+  

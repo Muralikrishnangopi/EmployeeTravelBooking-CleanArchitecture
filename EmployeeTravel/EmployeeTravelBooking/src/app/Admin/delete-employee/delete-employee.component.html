@@ -1,0 +1,19 @@
+<div class="delete-dialog-overlay">
+    <div class="delete-dialog-container">
+      <h5 *ngIf="!isManager">Are you sure you want to delete this employee {{employee.fullName}}?</h5>
+      <h5 *ngIf="isManager">{{employee.fullName}} is a manager. Please select a new manager for the subordinates:</h5>
+      <div *ngIf="isManager">
+        <label for="managerSelect">Select New Manager:</label>
+        <select [(ngModel)]="selectedManagerId" id="managerSelect">
+          <option *ngFor="let manager of managerList" [value]="manager.id">
+            {{ manager.fullName }}
+          </option>
+        </select>
+      </div>
+  
+      <div class="delete-dialog-actions">
+        <button class="btn-cancel" (click)="onCancelDelete()">Cancel</button>
+        <button class="btn-confirm" (click)="onConfirmDelete()" [disabled]="selectedManagerId==-1">Confirm</button>
+      </div>
+    </div>
+  </div>

@@ -1,0 +1,17 @@
+<div class="dept-container">
+    <div class="dialog">
+      <form [formGroup]="deptForm" class="form-container">
+        <h3>Create Department</h3>
+        <label>Department Name</label>
+        <input type="text" class="form-control" formControlName="DeptName" />
+        <small *ngIf="deptForm.controls['DeptName']?.touched && deptForm.controls['DeptName'].hasError('required')">Departname is required..</small>
+        <div class="actions">
+          <button class="btn btn-primary" [disabled]="deptForm.invalid" (click)="onSubmit()">Submit</button>
+          <button class="btn btn-danger" (click)="onCancel()">Cancel</button>
+        </div>
+      </form>
+    </div>
+    </div>
+
+
+  

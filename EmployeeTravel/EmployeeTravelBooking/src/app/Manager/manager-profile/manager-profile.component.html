@@ -1,0 +1,206 @@
+<div class="home-container container animate-fade-in">
+  <!-- International Travel Table Section -->
+  <div class="justify-content-md-center table-title row">
+    <div class="col-md-12">
+      <label class="tbl-title">International Travel</label>
+    </div>
+  </div>
+  <div class="justify-content-md-center trv-table international row">
+    <div class="col">
+      <div class="table-container">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>S.No</th>
+              <th>Travel ID</th>
+              <th>Destination Location</th>
+              <th>Start Date</th>
+              <th>End Date</th>
+              <th>Travel Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngIf="internationalTravelData.length === 0">
+              <td colspan="6" class="text-center text-danger bg-light fs-4">
+                <b>No results found</b>
+              </td>
+            </tr>
+            <tr *ngFor="let travel of internationalTravelData;let serialNo=index">
+              <td>{{serialNo+1}}</td>
+              <td>{{travel.id}}</td>
+              <td>{{travel.destination}}</td>
+              <td>{{travel.startDate | date}}</td>
+              <td>{{travel.endDate | date}}</td>
+              <td>   <span class="status-badge" [ngClass]="{
+                'status-approved': travel.status === 'Approved',
+                'status-rejected': travel.status === 'Rejected',
+                'status-pending': travel.status === 'Pending'
+              }">{{ travel.status }}</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Domestic Travel Table Section -->
+  <div class="justify-content-md-center table-title row">
+    <div class="col-md-12">
+      <label class="tbl-title">Domestic Travel</label>
+    </div>
+  </div>
+  <div class="justify-content-md-center trv-table domestic row">
+    <div class="col">
+      <div class="table-container">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>S.No</th>
+              <th>Travel ID</th>
+              <th>Destination Location</th>
+              <th>Start Date</th>
+              <th>End Date</th>
+              <th>Travel Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngIf="domesticTravelData.length === 0">
+              <td colspan="6" class="text-center text-danger bg-light fs-4">
+                <b>No results found</b>
+              </td>            </tr>
+            <tr *ngFor="let travel of domesticTravelData;let serialNo=index;">
+              <td>{{serialNo+1}}</td>
+              <td>{{travel.id}}</td>
+              <td>{{travel.destination}}</td>
+              <td>{{travel.startDate | date}}</td>
+              <td>{{travel.endDate | date}}</td>
+              <td> <span class="status-badge" [ngClass]="{
+                'status-approved': travel.status === 'Approved',
+                'status-rejected': travel.status === 'Rejected',
+                'status-pending': travel.status === 'Pending'
+              }">{{ travel.status }}</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Display Profile -->
+  <div class="container profile-container  animate-slide-in">
+    <div class="card profile-card shadow-lg p-4 w-100">
+      <div class="row align-items-center">
+        <!-- Profile Icon -->
+        <div class="col-md-3 col-sm-12 text-center mb-3 mb-md-0">
+          <div class="profile-icon">
+            <i class="fa fa-user"></i>
+          </div>
+        </div>
+        <!-- Profile Details -->
+        <div class="col-md-9 col-sm-12">
+          <h2 class="card-title text-primary">{{ profile.fullName }}</h2>
+          <p><i class="fa fa-phone me-2 text-success"></i><strong>Phone:</strong> {{ profile.phoneNumber }}</p>
+          <p><i class="fa fa-envelope me-2 text-success"></i><strong>Email:</strong> {{ profile.email }}</p>
+          <p><i class="fa fa-briefcase me-2 text-success"></i><strong>Department:</strong> {{ profile.departmentName }}</p>
+          <p><i class="fa fa-calendar me-2 text-success"></i><strong>Date of Birth:</strong> {{ profile.dob | parsedate }}</p>
+          <div class="d-flex">
+            <button class="btn btn-primary mt-3" (click)="toggleEdit()">
+              Edit Profile
+            </button>
+            <button class="btn btn-primary mt-3 ms-2" (click)="Navigate()">
+              Change Password
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Profile -->
+  <div class="editContainer" *ngIf="isEditing">
+    <div class="container edit-form-container shadow p-4 w-100">
+      <h2 class="text-center text-primary">Edit Profile</h2>
+      <form (ngSubmit)="saveProfile()" class="mt-4">
+        <div class="row">
+          <!-- Name Field -->
+          <div class="col-md-12 col-sm-12 form-group mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input
+              type="text"
+              id="name"
+              [(ngModel)]="profile.fullName"
+              name="name"
+              class="form-control"
+              #name="ngModel"
+              pattern="^[a-zA-Z ]+$"
+              required
+            />
+            <div *ngIf="name.invalid && name.touched" class="text-danger">
+              <small *ngIf="name.errors?.['required']">Name is required.</small>
+              <small *ngIf="name.errors?.['pattern']">Enter name in correct format.</small>
+            </div>
+          </div>
+
+          <!-- Phone Number Field -->
+          <div class="col-md-12 col-sm-12 form-group mb-3">
+            <label for="phNo" class="form-label">Phone Number</label>
+            <input
+              type="tel"
+              id="phNo"
+              [(ngModel)]="profile.phoneNumber"
+              name="phNo"
+              class="form-control"
+              pattern="^\d+$"
+              maxlength="10"
+              minlength="10"
+              required
+              #phNo="ngModel"
+            />
+            <div *ngIf="phNo.invalid && phNo.touched" class="text-danger">
+              <small *ngIf="phNo.errors?.['required']">Phone number is required.</small>
+              <small *ngIf="phNo.errors?.['minlength'] || phNo.errors?.['maxlength']">Phone number must be exactly 10 digits.</small>
+              <small *ngIf="phNo.errors?.['pattern']">Enter Phone number in correct format</small>
+            </div>
+          </div>
+
+          <!-- Email Field -->
+          <div class="col-md-12 col-sm-12 form-group mb-3">
+            <label for="emailId" class="form-label">Email</label>
+            <input
+              type="email"
+              id="emailId"
+              [(ngModel)]="profile.email"
+              name="emailId"
+              #emailId="ngModel"
+              class="form-control"
+              disabled="true"
+            />
+            <div *ngIf="emailId.invalid && emailId.touched" class="text-danger">
+              <small *ngIf="emailId.errors?.['required']">Email is required.</small>
+              <small *ngIf="emailId.errors?.['email']">Enter email in Correct format</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <button
+            type="submit"
+            class="btn btn-success px-4 me-3"
+            [disabled]="(phNo.invalid || emailId.invalid || name.invalid)"
+          >
+            <i class="fa fa-save me-1"></i>Save
+          </button>
+          <button
+            type="button"
+            class="btn btn-danger px-4 ms-3"
+            (click)="cancelEdit()"
+          >
+            <i class="fa fa-times me-1"></i>Cancel
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+

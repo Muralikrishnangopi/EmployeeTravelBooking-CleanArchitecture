@@ -1,0 +1,16 @@
+<header class="header">
+  <div class="logo">
+    <img src="assets/TravelPortal.jpg" alt="logo">
+    <!-- <a routerLink="/" class="logo-text">Employee Travel Management</a> -->
+  </div>
+  <div class="hamburger" (click)="toggleNavbar()">
+    <i class="fas fa-bars"></i>
+  </div>
+  <nav class="navbar" [ngClass]="{'show-navbar': isNavbarVisible}">
+    <ul class="nav-links">
+      <li><a routerLink="home" routerLinkActive="active-link"><i class="fas fa-home"></i> Home</a></li>
+      <li><a routerLink="about-us" routerLinkActive="active-link"><i class="fas fa-info-circle"></i> About Us</a></li>
+      <li><a routerLink="login" routerLinkActive="active-link"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+    </ul>
+  </nav>
+</header>

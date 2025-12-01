@@ -1,0 +1,125 @@
+<div class="ctr">
+  <form [formGroup]="travelform" (ngSubmit)="onSubmit()">
+    <div class="row" style="display: flex; justify-content:space-around; align-items: center;">
+
+      <div class="col-12 col-sm-6 col-md-4 mt-3">
+        <label for="origin" class="form-label">Origin<span class="form-astrik">*</span></label>
+        <input type="text" class="form-control" id="origin" placeholder="Enter the origin" formControlName="origin" />
+        <span *ngIf="travelform.controls['origin'].invalid && travelform.controls['origin'].touched; " class="text-danger">
+          Origin field is required
+        </span>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 mt-3">
+        <label for="destination" class="form-label">Destination<span class="form-astrik">*</span></label>
+        <input type="text" class="form-control" id="destination" placeholder="Enter the destination" formControlName="destination" />
+        <span *ngIf="travelform.controls['destination'].invalid && travelform.controls['destination'].touched; " class="text-danger">
+          Destination field is required
+        </span>
+      </div>
+
+    </div>
+    <div class="row" style="display: flex; justify-content:space-around; align-items: center;">
+
+      <div class="col-12 col-sm-6 col-md-4 mt-3">
+        <label for="purpose" class="form-label">Purpose<span class="form-astrik">*</span></label>
+        <select class="form-select" formControlName="purpose">
+          <option value="" selected>Select one</option>
+          <option value="Client Meeting">Client Meeting</option>
+          <option value="Training">Training</option>
+          <option value="Sales or Business">Sales or Business development trip</option>
+          <option value="Research or SiteVisit">Research or Sitevisit</option>
+          <option value="Conference">Conference</option>
+          <option value="Extended travel">Extended travel</option>
+        </select>
+        <span *ngIf="travelform.controls['purpose'].invalid && travelform.controls['purpose'].touched; " class="text-danger">
+          Purpose field is required
+        </span>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 mt-3">
+        <label for="client" class="form-label">Client<span class="form-astrik">*</span></label>
+        <input type="text" class="form-control" id="client" placeholder="Enter the client" formControlName="client" />
+        <span *ngIf="travelform.controls['client'].invalid && travelform.controls['client'].touched; " class="text-danger">
+          Client field is required
+        </span>
+      </div>
+
+    </div>
+
+    <div class="row" style="display: flex; justify-content:space-around; align-items: center;">
+
+      <div class="col-12 col-sm-6 col-md-4 mt-3">
+        <label for="travelin" class="form-label">Travel in<span class="form-astrik">*</span></label>
+        <select class="form-select" formControlName="travelin">
+          <option value="" selected>Select one</option>
+          <option value="Domestic">Domestic</option>
+          <option value="International">International</option>
+        </select>
+        <span *ngIf="travelform.controls['travelin'].invalid && travelform.controls['travelin'].touched; " class="text-danger">
+          Travel In field is required
+        </span>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 mt-3">
+        <label for="businessimpact" class="form-label">Business Impact<span class="form-astrik">*</span></label>
+        <select class="form-select" formControlName="businessimpact">
+          <option value="" selected>Select Business Impact</option>
+          <option value="Billing Loss">Billing Loss</option>
+          <option value="Delay in Completing Project/Assignment">Delay in Completing Project/Assignment</option>
+          <option value="Client Requirement will not be met">Client Requirement will not be met</option>
+          <option value="Internal Business Impact">Internal Business Impact</option>
+        </select>
+        <span *ngIf="travelform.controls['businessimpact'].invalid && travelform.controls['businessimpact'].touched; " class="text-danger">
+          Business Impact field is required
+        </span>
+      </div>
+
+    </div>
+
+    <div class="row" style="display: flex; justify-content:space-around; align-items: center;">
+
+      <div class="col-12 col-sm-6 col-md-4 mt-3">
+        <label for="triptype" class="form-label">Trip Type<span class="form-astrik">*</span></label>
+        <select class="form-select" formControlName="triptype">
+          <option value="" selected>Select one</option>
+          <option value="One Way">One Way</option>
+          <option value="Round Trip">Roundtrip</option>
+        </select>
+        <span *ngIf="travelform.controls['triptype'].invalid && travelform.controls['triptype'].touched; " class="text-danger">
+          Trip Type field is required
+        </span>
+      </div>
+
+    </div>
+
+    <div class="row" style="display: flex; justify-content:space-around; align-items: center;">
+      <div class="col-12 col-sm-6 col-md-4 d-flex mt-3 align-items-center gap-3 mb-3">
+        <div class="d-flex flex-column">
+          <label for="startdate" class="form-label">Start Date<span class="form-astrik">*</span></label>
+          <input type="date" class="form-control" id="startdate" [min]="minStartDate | date:'yyyy-MM-dd'" style="height: 40px;" (change)="onStartDateChange($event)" formControlName="startdate" />
+          <span *ngIf="travelform.controls['startdate']?.invalid && travelform.controls['startdate'].touched; " class="text-danger">
+            <span *ngIf="travelform.get('startdate')?.hasError('required');" class="text-danger">Start date required</span>
+          </span>
+          <span *ngIf="travelform.get('startdate')?.hasError('startDateInvalid');" class="text-danger">
+            Start date cannot be a past day
+          </span>
+        </div>
+        <div class="d-flex flex-column" *ngIf="this.travelform.get('startdate')?.value && !this.travelform.get('startdate')?.invalid">
+          <label for="enddate" class="form-label">End Date<span class="form-astrik">*</span></label>
+          <input type="date" class="form-control" id="enddate" [min]="minEndDate ? (minEndDate | date:'yyyy-MM-dd') : null" style="height: 40px;" formControlName="enddate" />
+          <span *ngIf="travelform.controls['enddate'].invalid && travelform.controls['enddate'].touched; " class="text-danger">
+            <span *ngIf="travelform.get('enddate')?.hasError('required');" class="text-danger">End date required</span>
+          </span>
+          <span *ngIf="travelform.get('enddate')?.hasError('endDateInvalid');" class="text-danger">
+            End date must be after start date
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-success w-25" [disabled]="this.travelform.invalid" style="display: flex; justify-content: center; margin: 0 auto;">
+      Submit
+    </button>
+  </form>
+</div>

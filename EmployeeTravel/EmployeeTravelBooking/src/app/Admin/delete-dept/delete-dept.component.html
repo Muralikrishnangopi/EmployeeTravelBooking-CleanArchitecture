@@ -1,0 +1,20 @@
+<div class="delete-dialog-overlay">
+    <div class="delete-dialog-container">
+      <h5>Are you sure you want to delete this Department {{dept.name}} </h5>
+      <h5>Please select a new department for the employees</h5>
+      <div >
+        <label for="managerSelect">Select New Department:</label>
+        <select [(ngModel)]="selectedDepartmentId" id="managerSelect">
+          <option *ngFor="let department of departmentList" [value]="department.id">
+            {{ department.name }}
+          </option>
+        </select>
+      </div>
+  
+      <div class="delete-dialog-actions">
+        <button class="btn-cancel" (click)="onCancelDelete()">Cancel</button>
+        <button class="btn-confirm" (click)="onConfirmDelete()" [disabled]="selectedDepartmentId==-1">Confirm</button>
+      </div>
+    </div>
+  </div>
+  

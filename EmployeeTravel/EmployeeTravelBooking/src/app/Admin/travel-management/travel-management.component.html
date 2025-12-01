@@ -1,0 +1,33 @@
+<div *ngIf="isLoading" class="text-center my-5">
+    <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+  </div>
+  
+  <div *ngIf="!isLoading && travelRequests.length > 0" class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4" *ngFor="let request of travelRequests">
+        <div class="card shadow-lg border-0">
+          <div class="card-body">
+            <h5 class="card-title text-primary fw-bold">{{ request.destination }}</h5>
+            <p class="card-text text-muted">
+              <strong>Start Date:</strong> {{ request.startDate | parsedate  }}<br>
+              <strong>End Date:</strong> {{ request.endDate | parsedate }}<br>
+              <strong>Purpose:</strong> {{ request.purpose }}<br>
+              <strong>Client:</strong> {{ request.client }}<br>
+              <strong>Employee:</strong> {{ request.employeeName }}<br>
+              <strong>Manager:</strong> {{ request.managerName }}<br>
+              <strong>Status:</strong> 
+              <span [class]="getStatusClass(request.status)">{{ request.status }}</span><br>
+              <strong>Comments:</strong> {{ request.comments }}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div *ngIf="!isLoading && travelRequests.length === 0" class="text-center my-5">
+    <h5 class="text-danger">No travel records found</h5>
+  </div>
+  

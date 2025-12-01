@@ -1,0 +1,158 @@
+/* Styling for Role Selection Buttons */
+.btn {
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 25px;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+thead{
+  position: sticky;
+  top:0;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.btn-success {
+  background-color: #28a745;
+  border-color: #28a745;
+}
+
+.btn:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+.btn:focus {
+  box-shadow: none;
+}
+
+/* Enhance the select dropdown */
+.form-select {
+  border-radius: 15px;
+  padding: 10px;
+  background-color: #28a745;
+  color: white;
+  font-size: 16px;
+}
+
+.form-select:focus {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+/* Enhance the table container for scroll */
+.table-container {
+  height: 400px;
+  overflow-y: auto;
+}
+
+/* Styling for table header */
+thead {
+  color: white;
+}
+
+thead th {
+  background-color: #3498db;
+
+  font-weight: bold;
+  text-align: center;
+  font-size: 18px;
+}
+
+/* Styling for table rows */
+table {
+  width: 100%;
+}
+
+tbody tr:hover {
+  background-color: #f1f1f1;
+  cursor: pointer;
+}
+
+tbody td {
+  text-align: center;
+  font-size: 14px;
+  padding: 10px;
+}
+
+/* Styling for no records found message */
+.text-danger {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Adding some additional styling for the title and pagination spinner */
+.text-center {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+h3.text-info {
+  font-size: 28px;
+}
+
+.app-loading-spinner {
+  margin-top: 20px;
+}
+.search-container {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  position: absolute;
+  right: 100px; /* Align to the right */
+  top: 95px; /* Adjust the vertical position as needed */
+  margin: 90px auto;
+  width: 25%;
+  margin-top: 20px;
+ 
+}
+
+.search-container .textbox {
+  flex-grow: 1; /* Make the textbox take up the available space */
+  padding-left: 30px; /* Add some padding for the icon inside the textbox */
+  height: 40px; /* Adjust input height */
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+ 
+}
+
+#title{
+  font-family: 'Times New Roman', serif;
+  font-size: 24px; /* Adjust font size for readability */
+  font-weight: 600; /* Slightly bold for emphasis */
+  text-align: center; /* Ensures the text is centered */
+  color:#000000; /* Professional, soft blue for the 'text-info' color */
+  margin-bottom: 16px; 
+}
+#title :hover{
+  color: #138496; /* Slightly darker blue when hovered */
+  cursor: pointer;
+}
+
+.search-container .textbox:focus {
+  border-color: #007bff;
+}
+
+.search-container #searchIcon {
+  position: absolute;
+  left: 10px; /* Position the icon inside the textbox */
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #888;
+}
+@media (max-width: 768px) {
+  .search-container {
+    position: relative;
+    width: 80%; /* Adjust width to take up more space on smaller screens */
+    top: 0; /* Remove top offset for smaller screens */
+    margin-bottom: 1px; /* Add space between search and table */
+    left: 30px;
+  }
+}

@@ -1,0 +1,182 @@
+/* General Table Styles */
+.main-container{
+  margin: 20px auto;
+}
+
+.table-responsive {
+  max-height: 400px;  /* Make the table scrollable if it exceeds 5 rows */
+  overflow-y: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+.table th,
+.table td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+.table-striped tbody tr:nth-child(odd) {
+  background-color: #f9f9f9;  /* Light striped rows */
+}
+
+.table-hover tbody tr:hover {
+  background-color: #e9ecef;  /* Hover effect */
+}
+
+.table th {
+  background-color: #3498db;
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Status Badge Styles */
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #fff;
+}
+
+.status-approved {
+  background-color: #28a745; /* Green for approved */
+}
+
+.status-rejected {
+  background-color: #dc3545; /* Red for rejected */
+}
+
+.status-pending {
+  background-color: #ffc107; /* Yellow for pending */
+}
+
+/* Filter Button Styles */
+.filter-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.filter-button.active {
+  background-color: #0056b3;
+}
+
+.filter-button:hover {
+  background-color: #0056b3;
+}
+
+/* Modal Styles */
+/* Modal Styles */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+}
+
+.modal.show {
+  display: block;
+}
+
+.modal-dialog {
+  margin: 100px auto;
+  max-width: 600px;
+  width: 90%; /* Allowing modal to take 90% width on smaller screens */
+}
+
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-body {
+  padding: 10px;
+}
+
+/* Mobile screen responsiveness */
+@media (max-width: 768px) {
+  .modal-dialog {
+    margin: 50px auto;
+    width: 85%; /* Reduce the width of the modal on mobile screens */
+  }
+
+  .modal-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 10px;
+  }
+
+  .modal-title {
+    font-size: 1.2em; /* Adjust title size for smaller screens */
+    margin-bottom: 10px;
+  }
+
+  .modal-body {
+    padding: 15px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal-dialog {
+    margin: 30px auto;
+    width: 95%; /* Further reduce the width for very small screens */
+  }
+
+  .modal-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 5px;
+  }
+
+  .modal-title {
+    font-size: 1.1em;
+    margin-bottom: 5px;
+  }
+
+  .modal-body {
+    padding: 10px;
+  }
+
+  .btn-close {
+    font-size: 1.2em;
+    padding: 5px 10px;
+  }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 767px) {
+  .table th, .table td {
+    font-size: 0.9rem; /* Smaller text on mobile */
+    padding: 8px;
+  }
+
+  .filter-button {
+    font-size: 0.8rem;
+    padding: 8px 15px;
+  }
+
+  .modal-dialog {
+    width: 100%;
+    margin: 20px;
+  }
+}

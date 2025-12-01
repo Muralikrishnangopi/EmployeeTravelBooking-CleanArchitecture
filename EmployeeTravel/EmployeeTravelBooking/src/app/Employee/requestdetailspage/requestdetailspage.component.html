@@ -1,0 +1,67 @@
+<div class="container-fluid py-4">
+  <!-- International Table -->
+  <div class="card mb-5 shadow-lg">
+    <div class="card-header bg-primary text-white">
+      <h3 class="m-0">International Travel Requests</h3>
+    </div>
+    <div class="card-body table-responsive">
+      <table class="table table-hover align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th>Travel Id</th>
+            <th>Destination</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Status</th>
+
+          </tr>
+        </thead>
+        <tbody>
+          <ng-container *ngFor="let item of travelrequest">
+            <tr *ngIf="item.travelIn !== 'Domestic'" [ngClass]="{'table-warning': item.status === 'Pending', 'table-success': item.status === 'Approved', 'table-danger': item.status === 'Rejected'}">
+              <td>{{item.id}}</td>
+              <td>{{item.destination}}</td>
+              <td>{{item.startDate | parsedate}}</td>
+              <td>{{item.endDate | parsedate}}</td>
+              <td><span class="badge" [ngClass]="{'bg-success': item.status === 'Approved', 'bg-warning text-dark': item.status === 'Pending', 'bg-danger': item.status === 'Rejected'}">{{item.status}}</span></td>
+
+            </tr>
+          </ng-container>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Domestic Table -->
+  <div class="card shadow-lg">
+    <div class="card-header bg-success text-white">
+      <h3 class="m-0">Domestic Travel Requests</h3>
+    </div>
+    <div class="card-body table-responsive">
+      <table class="table table-hover align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th>Travel Id</th>
+            <th>Destination</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Status</th>
+
+          </tr>
+        </thead>
+        <tbody>
+          <ng-container *ngFor="let item of travelrequest">
+            <tr *ngIf="item.travelIn === 'Domestic'" [ngClass]="{'table-warning': item.status === 'Pending', 'table-success': item.status === 'Approved', 'table-danger': item.status === 'Rejected'}">
+              <td>{{item.id}}</td>
+              <td>{{item.destination}}</td>
+              <td>{{item.startDate | parsedate}}</td>
+              <td>{{item.endDate | parsedate}}</td>
+              <td><span class="badge" [ngClass]="{'bg-success': item.status === 'Approved', 'bg-warning text-dark': item.status === 'Pending', 'bg-danger': item.status === 'Rejected'}">{{item.status}}</span></td>
+
+            </tr>
+          </ng-container>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

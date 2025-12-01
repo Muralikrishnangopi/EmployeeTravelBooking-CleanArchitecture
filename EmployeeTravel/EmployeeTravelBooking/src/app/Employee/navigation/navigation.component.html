@@ -1,0 +1,56 @@
+
+<nav>
+  <img src="https://travel.virtusa.com/assets/virtusa-travel-logo-CLDVjufX.png" alt="Travel Logo">
+  <i class="fas fa-bars" (mouseover)="toggleSidebar()"></i>
+  <div class="sidebar" [class.active]="isSidebarOpen" (mouseleave)="toggleSidebar()">
+    <ul class="menu">
+      <li class="menu-item">
+        <a routerLink="/employee/home" class="menu-link">
+          <i class="fa-solid fa-tachometer-alt menu-icon "></i>
+           <!-- Dashboard icon -->
+          <span class="menu-text">Dashboard</span>
+        </a>
+      </li>
+      
+      <li class="menu-item">
+        <a routerLink="/employee/travelrequest" class="menu-link">
+          <i class="fa-solid fa-paper-plane menu-icon "></i> <!-- New Request icon -->
+          <span class="menu-text">New Request</span>
+        </a>
+      </li>
+      
+      <li class="menu-item">
+        <a routerLink="/employee/travelrequestdetail" class="menu-link">
+          <i class="fa-solid fa-history"></i> <!-- Request History icon -->
+          <span class="menu-text">Request History</span>
+        </a>
+      </li>
+      
+      <li class="menu-item">
+        <a routerLink="/employee/travelpolicy" class="menu-link">
+          <i class="fa-solid fa-book"></i> <!-- Travel Policy icon -->
+          <span class="menu-text">Travel Policy</span>
+        </a>
+      </li>
+      
+      <li class="menu-item">
+        <a routerLink="/employee/changepassword" class="menu-link">
+          <i class="fa-solid fa-key"></i> <!-- Change Password icon -->
+          <span class="menu-text">Change Password</span>
+        </a>
+      </li>
+      
+      <li class="menu-item">
+        <a class="menu-link" (click)="OnLogout()">
+          <i class="fa-solid fa-sign-out-alt"></i> <!-- Logout icon -->
+          <span class="menu-text">Logout</span>
+        </a>
+      </li>
+      
+    </ul>
+  </div>
+
+</nav>
+
+<router-outlet></router-outlet>
+

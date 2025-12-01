@@ -1,0 +1,33 @@
+<div class="main-container">
+  <h3 class="text">Department Details</h3>
+  <div class="add-button">
+    <button class="btnsearch" (click)="addDepartment()">
+        <i class="fas fa-plus"></i>AddDepartment
+      </button>
+  </div>
+  <table class="table table-container table-striped table-bordered table-hover table-sm">
+    <thead class="table-success">
+      <th>S No</th>
+      <th>Name</th>
+      <th>Actions</th>
+    </thead>
+    <tbody>
+      <tr *ngFor="let Department of Departments; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ Department.name }}</td>
+        <td class="btn-actions">
+          <button (click)="editDepartment(Department)" class="btn btn-outline-success btn-sm">
+            <i class="fas fa-edit" ></i>
+          </button>
+          <button (click)="openDeleteDialog(Department)" class="btn btn-outline-danger btn-sm ms-2">
+            <i class="fas fa-trash-alt"></i>
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<app-create-dept *ngIf="isCreate" (isSubmit)="childFn($event)"></app-create-dept>
+<app-edit-dept *ngIf="isEdit" [departmentData]="deptData" (childData)="fetchData($event)"></app-edit-dept>
+<app-delete-dept *ngIf="showDeleteDialog" [dept]="selectedDepartment" [departmentList]="DepartmentList" (deleteConfirmed)="handleConfirmation($event)"></app-delete-dept>
+

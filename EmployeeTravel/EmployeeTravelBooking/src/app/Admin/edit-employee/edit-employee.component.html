@@ -1,0 +1,104 @@
+<div class="form-container">
+    <div class="card">
+        <div class="card-header">
+            <h5 class="card-title d-flex justify-content-center">Employee Form</h5>
+        </div>
+
+        <div class="card-body">
+            <form [formGroup]="EmployeeForm">
+                <div class="row">
+                    <div class="col-6">
+                        <!-- Full Name Field -->
+                        <div class="form-group mb-2 mx-2">
+                            <label for="FullName">FullName<span class="text-danger">*</span></label>
+                            <input type="text" [(ngModel)]="employees!.fullName" formControlName="fullName" class="form-control" placeholder="Full Name">
+                            <div *ngIf="EmployeeForm.get('fullName')?.touched && EmployeeForm.get('fullName')?.invalid" class="text-danger">
+                                <small *ngIf="EmployeeForm.get('fullName')?.hasError('required')">FullName is required.</small>
+                                <small *ngIf="EmployeeForm.get('fullName')?.hasError('minlength')">FullName must be at least 3 characters.</small>
+                            </div>
+                        </div>
+
+                        <!-- Date of Birth Field -->
+                        <div class="form-group mb-2 mx-2">
+                            <label for="DOB">DOB<span class="text-danger">*</span></label>
+                            <input type="date" [(ngModel)]="employees!.dob" formControlName="dob" class="form-control" placeholder="DOB" [max]="maxDate">
+                            <div *ngIf="EmployeeForm.get('dob')?.touched && EmployeeForm.get('dob')?.invalid" class="text-danger">
+                                <small *ngIf="EmployeeForm.get('dob')?.hasError('required')">DOB is required.</small>
+                                <small *ngIf="EmployeeForm.get('dob')?.hasError('invalidAge')">Must be at least 18 years old.</small>
+                            </div>
+                        </div>
+
+                        <!-- Email Field -->
+                        <div class="form-group mb-2 mx-2">
+                            <label for="Email">Email<span class="text-danger">*</span></label>
+                            <input type="email" [(ngModel)]="employees!.email" formControlName="email" class="form-control" placeholder="Email">
+                            <div *ngIf="EmployeeForm.get('email')?.touched && EmployeeForm.get('email')?.invalid" class="text-danger">
+                                <small *ngIf="EmployeeForm.get('email')?.hasError('required')">Email is required.</small>
+                                <small *ngIf="EmployeeForm.get('email')?.hasError('email')">Invalid email format.</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="col-6">
+                        <!-- Phone Number Field -->
+                        <div class="form-group mb-2 mx-2">
+                            <label for="phonenumber">Phone Number<span class="text-danger">*</span></label>
+                            <input type="tel" [(ngModel)]="employees!.phoneNumber" formControlName="phoneNumber" class="form-control" placeholder="Phone Number">
+                            <div *ngIf="EmployeeForm.get('phoneNumber')?.touched && EmployeeForm.get('phoneNumber')?.invalid" class="text-danger">
+                                <small *ngIf="EmployeeForm.get('phoneNumber')?.hasError('required')">Phone Number is required.</small>
+                                <small *ngIf="EmployeeForm.get('phoneNumber')?.hasError('pattern')">Invalid Phone Number</small>
+                            </div>
+                        </div>
+
+                        <!-- Department Field -->
+                        <div class="form-group mb-2 mx-2">
+                            <label for="department">Department</label>
+                            <select formControlName="DepartmentId" [(ngModel)]="this.employees.departmentId" class="form-control">
+                                <option value="" disabled>Select a Department</option>
+                                <option *ngFor="let Department of Departments" [value]="Department.id">{{Department.name}}</option>
+                            </select>
+                            <div *ngIf="EmployeeForm.get('DepartmentId')?.touched && EmployeeForm.get('DepartmentId')?.invalid" class="text-danger">
+                                <small *ngIf="EmployeeForm.get('DepartmentId')?.hasError('required')">Department is required.</small>
+                            </div>
+                        </div>
+
+                        <!-- Role Field -->
+                        <div class="form-group mb-2 mx-2">
+                            <label for="role">Role<span class="text-danger">*</span></label>
+                            <select [(ngModel)]="employees!.role" formControlName="role" class="form-control">
+                                <option value="">Select Role</option>
+                                <option value="Manager">Manager</option>
+                                <option value="Employee">Employee</option>
+                            </select>
+                            <div *ngIf="EmployeeForm.get('role')?.touched && EmployeeForm.get('role')?.invalid" class="text-danger">
+                                <small *ngIf="EmployeeForm.get('role')?.hasError('required')">Role is required.</small>
+                            </div>
+                        </div>
+
+                        <!-- Manager Field -->
+                        <div class="form-group mb-2 mx-2">
+                            <label for="managerid">Manager</label>
+                            <select formControlName="managerId" class="form-control" [(ngModel)]="this.employees.managerId">
+                                <option value="" disabled>Select a manager</option>
+                                <option *ngFor="let manager of filterManagers" [value]="manager.id">
+                                  {{ manager.fullName }}
+                                </option>
+                            </select>
+                            <div *ngIf="EmployeeForm.get('managerId')?.touched && EmployeeForm.get('managerId')?.invalid" class="text-danger">
+                                <small>Manager is required</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="center-button">
+                    <button type="submit" class="btn btn-primary mt-3" (click)="OnSubmit()" [disabled]="EmployeeForm.invalid">Edit Employee</button>
+                    <button routerLink="/admin/EmployeeDetails" class="btn btn-danger mt-3">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

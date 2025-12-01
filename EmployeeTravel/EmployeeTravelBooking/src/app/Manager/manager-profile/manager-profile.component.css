@@ -1,0 +1,360 @@
+/* General Styles */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* Profile Styles */
+.profile-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 30px auto;
+}
+
+.profile-card {
+  border-radius: 10px;
+}
+
+.card-body {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.icon-container {
+  width: 120px;
+}
+
+.profile-icon {
+  color: #a296e6;
+}
+
+.profile-picture {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 25px;
+  padding: 10px 20px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: white;
+  text-transform: capitalize;
+}
+
+.status-approved {
+  background: #28a745;
+  box-shadow: 0 4px 6px rgba(40, 167, 69, 0.2);
+}
+
+.status-rejected {
+  background: #dc3545;
+  box-shadow: 0 4px 6px rgba(220, 53, 69, 0.2);
+}
+
+.status-pending {
+  background: #ffc107;
+  box-shadow: 0 4px 6px rgba(255, 193, 7, 0.2);
+}
+
+
+.editContainer {
+  position: fixed;
+  color: white;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.edit-form-container {
+  max-width: 600px;
+  background-color: #0f0f0f;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 30px;
+}
+
+.tbl-title {
+  font-size: 2em;
+  font-weight: 600;
+  color: #2980b9;
+}
+
+.tbl-desc {
+  font-size: 1.2em;
+  color: #7f8c8d;
+}
+
+.profile-icon {
+  background-color: #005f73;
+  color: #ffffff;
+  width: 100px;
+  height: 100px;
+  line-height: 100px;
+  border-radius: 50%;
+  margin: 0 auto;
+  font-size: 50px;
+}
+
+/* Table Styles */
+.table-container {
+  max-height: 400px;
+  overflow-y: auto;
+
+
+}
+
+.table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+
+.table th, .table td {
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #ecf0f1;
+  font-size: 14px;
+}
+
+.table th {
+  background-color: #3498db;
+  color: white;
+  font-weight: 600;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+}
+
+.table td {
+  background-color: #f7f9fc;
+}
+
+.table tr:hover {
+  background-color: #f1f3f5;
+  cursor: pointer;
+}
+.btn-dark{
+  background-color: #0f0f0f;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+
+  .tbl-title {
+    font-size: 1.5em;
+  }
+
+  .tbl-desc {
+    font-size: 1em;
+  }
+
+  .profile-container {
+    padding: 10px;
+  }
+
+  .card-body {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .profile-picture {
+    width: 100px;
+    height: 100px;
+  }
+
+  .profile-icon {
+    font-size: 5rem;
+  }
+
+  .card-title {
+    font-size: 20px;
+  }
+
+  .form-control {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .table th, .table td {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .edit-form-container {
+    width: 100%;
+  }
+}
+
+
+
+/* Container Style */
+.profile-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  animation: fadeIn 1s ease-out;
+}
+
+/* Profile Card Style */
+.profile-card {
+  background-color: white;
+  color: #003366; /* Navy Blue */
+  border: 2px solid #003366;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  width: 100%;
+  max-width: 600px;
+  animation: scaleUp 0.5s ease-out;
+}
+
+/* Profile Icon Style */
+.profile-icon {
+  font-size: 60px;
+  color: #007bff;
+  border-radius: 50%;
+  background-color: #f0f0f0;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect for Profile Icon */
+.profile-icon:hover {
+  background-color: #007bff;
+  color: #ffffff;
+  transform: scale(1.1);
+}
+
+.animate-slide-in {
+  animation: slideIn 0.8s ease-out;
+}
+
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-in;
+}
+
+
+/* Text Styles */
+.card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.card-title, p {
+  transition: color 0.3s ease;
+}
+
+/* Hover effect for text */
+.profile-card:hover .card-title,
+.profile-card:hover p {
+  color: #0056b3;
+}
+
+/* Styling for the 'Edit' button */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for the 'Edit' button */
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Animation to fade in */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Animation to scale up */
+@keyframes scaleUp {
+  0% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Slide-in from Left Animation */
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,94 @@
+.main-container
+{
+    margin: 0 auto;
+    width: 30%;
+    position: relative;
+}
+.table-container{
+    border-collapse: collapse;
+    padding: 10px;
+    text-align: center;
+    margin-top: 50px;
+}
+thead{
+/*    background-color: rgb(168, 247, 221);
+*/    color: black;
+    text-align: center;
+}
+th,td{
+    padding: 10px;
+    /* border: 1px solid black; */
+}
+.text{
+    text-align: center;
+    margin: 10px auto;
+}
+
+
+.btn-actions{
+    display: flex;
+    justify-content: space-evenly;
+  }
+  /* Styling for Action Buttons */
+  .btn {
+    padding: 6px 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .btn:hover {
+    opacity: 0.8;
+  }
+  
+  /* Customizing Button Colors */
+  .btn-outline-success {
+    color: #28a745;
+    border-color: #28a745;
+  }
+  
+  .btn-outline-success:hover {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  .btn-outline-danger {
+    color: #dc3545;
+    border-color: #dc3545;
+  }
+  
+  .btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  /* Adjusting Icon Spacing in Buttons */
+  .btn i {
+    margin-right: 5px;
+  }
+
+   .add-button{
+    position: absolute;
+    right: 0;
+   }
+   .btnsearch {
+    background-color: #007bff;
+    border: none;
+    padding: 5px 15px;
+    margin-left: 10px;
+    color: white;
+    font-size: 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+  }
+@media (max-width: 768px) {
+    .table-responsive {
+      max-height: none; /* Remove the max-height for smaller screens */
+    }
+    
+    .table th, .table td {
+      font-size: 12px;
+    }
+}

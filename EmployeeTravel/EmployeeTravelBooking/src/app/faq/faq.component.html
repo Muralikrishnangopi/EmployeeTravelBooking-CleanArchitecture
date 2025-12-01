@@ -1,0 +1,14 @@
+<app-navigation></app-navigation>
+<div class="faq-container">
+    <h1>Frequently Asked Questions</h1>
+    <div *ngFor="let faq of faqs; let i = index" class="faq-item">
+      <h2 (click)="toggleAnswer(i)">
+        {{ faq.question }}
+        <span [ngClass]="{'arrow-down': !faq.showAnswer, 'arrow-up': faq.showAnswer}"></span>
+      </h2>
+      <p *ngIf="faq.showAnswer">
+        {{ faq.answer }}
+      </p>
+    </div>
+  </div>
+  

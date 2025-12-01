@@ -1,0 +1,57 @@
+<div class="container mt-4">
+
+
+  <!-- Table displaying employee or manager data -->
+  <div *ngIf="!isloading && !Error">
+    <h4 class="text-center mb-4" id="title">SUBORDINATES LIST</h4>
+ 
+    <div class="search-container">
+      <i class="fa fa-search" id="searchIcon" aria-hidden="true"></i>
+      <input type="text" class="textbox" [(ngModel)]="searchText" placeholder="Search by name..." />
+    </div>
+     <br>
+    <div class="table-container" >
+
+   
+
+      <table class="table table-striped table-hover table-bordered table-sm">
+        <thead>
+          <tr>
+            <th class="text-white">S.No</th>
+            <th class=" text-white">Name</th>
+            <th class=" text-white">Date of Birth</th>
+            <th class=" text-white">Email</th>
+            <th class=" text-white">Contact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- <tr>
+            <td colspan="2"><button class="btn btn-lg btn-primary me-3" (click)="setRole('Employee')">Employee</button></td>
+            <td colspan="3"><button class="btn btn-lg btn-success me-3" (click)="setRole('Manager')">Manager</button></td>
+          </tr> -->
+          <tr *ngFor="let emp of employeesList|employeefilter:searchText;let i=index">
+            <td>{{ i+1 }}</td>
+            <td>{{ emp.fullName }}</td>
+
+            <td>{{ emp.dob | parsedate }}</td>
+            <td>{{ emp.email }}</td>
+            <td>{{ emp.phoneNumber }}</td>
+          </tr>
+          <tr *ngIf="(employeesList|employeefilter:searchText).length === 0">
+            <td colspan="5" class="text-center text-danger">No records found</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Loading spinner when new data is being loaded -->
+    <div *ngIf="isloadingMore" class="text-center">
+      <app-loading-spinner></app-loading-spinner>
+    </div>
+  </div>
+
+  <!-- Error message -->
+  <div *ngIf="Error" class="error-message text-danger text-center">
+    {{ Error }}
+  </div>
+</div>

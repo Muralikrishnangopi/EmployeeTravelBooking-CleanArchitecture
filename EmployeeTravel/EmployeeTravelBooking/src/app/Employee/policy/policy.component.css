@@ -1,0 +1,180 @@
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+}
+ 
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+ 
+ 
+header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+ 
+header h1 {
+  font-size: 2.8rem;
+  color: #007bff;
+  font-weight: bold;
+}
+ 
+header p {
+  font-size: 1.2rem;
+  color: #6c757d;
+}
+ 
+hr {
+  width: 70%;
+  margin: 1.5rem auto;
+  border-top: 2px solid #dee2e6;
+}
+ 
+ 
+h2 {
+  color: #495057;
+  font-size: 1.8rem;
+  border-bottom: 3px solid #e9ecef;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+ 
+ 
+.text-justify {
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+ 
+ 
+.list-group {
+  margin-top: 1rem;
+}
+ 
+.list-group-item {
+  border: none;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border-left: 5px solid #007bff;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  transition: transform 0.2s ease-in-out, background-color 0.2s ease-in-out;
+}
+ 
+.list-group-item:hover {
+  background-color: #e9ecef;
+  transform: translateX(5px);
+}
+ 
+.list-group-item .bi {
+  font-size: 1.4rem;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+ 
+.border-primary {
+  border-left-color: #0d6efd !important;
+}
+ 
+.border-danger {
+  border-left-color: #dc3545 !important;
+}
+ 
+.bi-check-circle-fill {
+  color: #28a745;
+}
+ 
+.bi-x-circle-fill {
+  color: #dc3545;
+}
+ 
+ 
+.row .col-md-6 ul {
+  padding: 0;
+}
+ 
+.row .col-md-6 ul .list-group-item {
+  border-left: 5px solid #17a2b8;
+  background-color: #f8f9fa;
+}
+ 
+ 
+.alert {
+  background-color: #eaf4ff;
+  color: #007bff;
+  border: 1px solid #b6dfff;
+  font-size: 1rem;
+  border-radius: 5px;
+  padding: 1rem;
+}
+ 
+ 
+.bg-primary {
+  background-color: #0d6efd !important;
+  color: white !important;
+}
+ 
+.text-center h2 {
+  font-size: 1.8rem;
+}
+ 
+.text-center a {
+  color: #ffffff;
+  font-size: 1.2rem;
+  text-decoration: underline;
+  transition: color 0.3s;
+}
+ 
+.text-center a:hover {
+  color: #f8f9fa;
+}
+ 
+ 
+button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+ 
+button:hover {
+  background: #0056b3;
+}
+ 
+ 
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+ 
+  header p {
+    font-size: 1rem;
+  }
+ 
+  .container {
+    padding: 1rem;
+  }
+ 
+  h2 {
+    font-size: 1.5rem;
+  }
+ 
+  .list-group-item {
+    padding: 0.8rem;
+  }
+ 
+  .alert {
+    font-size: 0.9rem;
+  }
+}

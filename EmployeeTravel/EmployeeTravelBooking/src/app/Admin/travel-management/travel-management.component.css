@@ -1,0 +1,65 @@
+*{
+  width: auto;
+  height: auto;
+}
+.container {
+    margin-top: 2rem;
+  }
+  
+  .card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  .card-title {
+    font-size: 1.25rem;
+    color: #0056b3;
+  }
+  
+  .card-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  
+  .text-muted {
+    color: #6c757d;
+  }
+  
+  .text-danger {
+    color: #dc3545;
+  }
+  
+  .spinner-border {
+    display: inline-block;
+    width: 3rem;
+    height: 3rem;
+    border-width: 0.3rem;
+  }
+  
+  .shadow-lg {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15) !important;
+  }
+  
+  /* Status Badge Styling */
+  .status-approved {
+    color: #28a745;
+    font-weight: bold;
+  }
+  
+  .status-rejected {
+    color: #dc3545;
+    font-weight: bold;
+  }
+  
+  .status-pending {
+    color: #ffc107;
+    font-weight: bold;
+  }
+  

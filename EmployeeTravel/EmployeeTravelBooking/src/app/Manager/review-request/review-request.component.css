@@ -1,0 +1,187 @@
+/* General Styles */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f7f6; /* Light gray background */
+  color: #333; /* Dark text color */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h2, h3 {
+  color: #0069d9; /* Primary Blue for headings */
+  font-weight: bold;
+}
+
+/* Table Styles */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: 30px; /* Space below the table */
+}
+
+/* Style for Table */
+.table {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table th, .table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.table-striped tbody tr:nth-child(odd) {
+  background-color: #f8f9fa; /* Light background for odd rows */
+}
+
+.table-bordered th, .table-bordered td {
+  border: 1px solid #ddd;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #e9ecef; /* Hover effect for table rows */
+}
+
+.table thead {
+  background-color: #3498db;
+  color: #fff;
+  text-align: center;
+}
+
+.table th {
+  font-weight: bold;
+}
+
+/* Action Buttons */
+button {
+  border-radius: 5px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.btn-sm {
+  font-size: 0.9rem;
+}
+
+/* No Records Message */
+.no-records {
+  font-size: 1.2rem;
+  color: #dc3545; /* Red color */
+  padding: 10px;
+  text-align: center;
+  background-color: #f8d7da;
+  border-radius: 5px;
+}
+
+/* Travel Detail Section */
+.detail-card {
+  background-color: #ffffff;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.detail-item {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.left-column{
+  margin-left: 23%;
+}
+
+.detail-item strong {
+  color: #007bff; /* Blue color for labels */
+}
+
+/* Card Button Styles */
+.btn-success {
+  background-color: #28a745;
+  border-color: #28a745;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+/* Grid Layout for Details */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+
+}
+
+.col-md-6 {
+  flex: 1 0 50%;
+  padding: 10px;
+
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 767px) {
+  .col-md-6 {
+    flex: 1 0 100%; /* Stack columns vertically on small screens */
+  }
+
+  .table th, .table td {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+
+  .detail-card {
+    padding: 15px; /* Less padding on smaller screens */
+  }
+
+  h2, h3 {
+    font-size: 1.5rem;
+  }
+
+  .btn-success, .btn-danger {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+  }
+
+  .no-records {
+    font-size: 1rem;
+  }
+}
+
+/* Scrollable Table for Small Screens */
+.table-responsive {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  table-layout: auto; /* Allows horizontal scrolling on small devices */
+}
+
+/* Additional spacing for buttons in the details section */
+.text-center .btn {
+  margin: 0 10px;
+}
+
+/* Improve readability of text */
+.detail-item {
+  font-size: 1rem;
+  font-weight: normal;
+}
+

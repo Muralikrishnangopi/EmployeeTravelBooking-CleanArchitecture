@@ -1,0 +1,16 @@
+export interface TravelRequest{
+    id: number,
+    managerId: number,
+    startDate: Date,
+    endDate: Date,
+    approvedDate: Date,
+    origin:string,
+    destination: string,
+    purpose: string,
+    status: string,
+    client: string,
+    travelIn: string,
+    employeeId: number,
+    comment : string,
+    fullName:string,
+   }

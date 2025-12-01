@@ -1,0 +1,262 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\EmployeeTravelManagement.Persistence\\EmployeeTravelManagement.Persistence.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\EmployeeTravelManagement.Persistence\\EmployeeTravelManagement.Persistence.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\EmployeeTravelManagement.Persistence\\EmployeeTravelManagement.Persistence.csproj",
+        "projectName": "EmployeeTravelManagement.Persistence",
+        "projectPath": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\EmployeeTravelManagement.Persistence\\EmployeeTravelManagement.Persistence.csproj",
+        "packagesPath": "C:\\Users\\Praso\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\EmployeeTravelManagement.Persistence\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Praso\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "C:\\Users\\Praso\\Desktop\\Publish": {},
+          "D:\\Emp\\Emp_Travel_Booking_MFE\\EmployeeTravelBookingSystem\\Backend\\Publish": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Application\\Employee_TravelBooking.Application.csproj": {
+                "projectPath": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Application\\Employee_TravelBooking.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Application\\Employee_TravelBooking.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Application\\Employee_TravelBooking.Application.csproj",
+        "projectName": "Employee_TravelBooking.Application",
+        "projectPath": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Application\\Employee_TravelBooking.Application.csproj",
+        "packagesPath": "C:\\Users\\Praso\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Praso\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "C:\\Users\\Praso\\Desktop\\Publish": {},
+          "D:\\Emp\\Emp_Travel_Booking_MFE\\EmployeeTravelBookingSystem\\Backend\\Publish": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Domain\\Employee_TravelBooking.Domain.csproj": {
+                "projectPath": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Domain\\Employee_TravelBooking.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.4.0, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[11.4.0, )"
+            },
+            "MediatR.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[11.1.0, )"
+            },
+            "Microsoft.AspNetCore.Identity": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Domain\\Employee_TravelBooking.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Domain\\Employee_TravelBooking.Domain.csproj",
+        "projectName": "Employee_TravelBooking.Domain",
+        "projectPath": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Domain\\Employee_TravelBooking.Domain.csproj",
+        "packagesPath": "C:\\Users\\Praso\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Praso\\Desktop\\EmployeeTravelBooking\\EmployeeTravelBooking.clean\\EmployeeTravelBooking.clean\\Employee_TravelBooking.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Praso\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "C:\\Users\\Praso\\Desktop\\Publish": {},
+          "D:\\Emp\\Emp_Travel_Booking_MFE\\EmployeeTravelBookingSystem\\Backend\\Publish": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

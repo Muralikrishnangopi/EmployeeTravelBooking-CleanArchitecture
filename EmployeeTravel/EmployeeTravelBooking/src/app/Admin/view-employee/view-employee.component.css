@@ -1,0 +1,143 @@
+/* Make the table responsive */
+.container {
+  position: relative; /* Allow absolute positioning of children */
+  margin: 20px auto;
+}
+.table-container {
+    max-height: 500px; /* Adjust this to limit the table height if needed */
+    overflow-y: auto;
+    margin-top: 55px;
+    height: 400px;
+  }
+  
+  /* Table Styling */
+  .table {
+    font-size: 14px;
+    border-collapse: collapse;
+  }
+  
+  .table th, .table td {
+    text-align: center;
+    padding: 5px 5px;
+  }
+  
+  .table thead {
+    background-color: #343a40;
+    color: white;
+    position: sticky;
+    top: 0;
+  }
+  
+  .table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f9f9f9;
+  }
+  
+  /* Add Hover Effect on Rows */
+  .table tbody tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+  }
+  
+  .btn-actions{
+    display: flex;
+    justify-content: space-evenly;
+  }
+  /* Styling for Action Buttons */
+  .btn {
+    padding: 6px 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .btn:hover {
+    opacity: 0.8;
+  }
+  
+  /* Customizing Button Colors */
+  .btn-outline-success {
+    color: #28a745;
+    border-color: #28a745;
+  }
+  
+  .btn-outline-success:hover {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  .btn-outline-danger {
+    color: #dc3545;
+    border-color: #dc3545;
+  }
+  
+  .btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  /* Adjusting Icon Spacing in Buttons */
+  .btn i {
+    margin-right: 5px;
+  }
+  
+  /* Optional: Add a subtle shadow effect */
+  .table, .btn {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .search-container {
+    display: flex;
+    position: absolute;
+    right: 10px; /* Align to the right */
+    top: 10px; /* Adjust the vertical position as needed */
+    width: 30%;
+    margin-top: 20px;
+    
+  }
+  
+  .search-container .textbox {
+    flex-grow: 1; /* Make the textbox take up the available space */
+    padding-left: 30px; /* Add some padding for the icon inside the textbox */
+    height: 40px; /* Adjust input height */
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    
+  }
+  
+  .search-container .textbox:focus {
+    border-color: #007bff;
+  }
+  
+  .search-container #searchIcon {
+    position: absolute;
+    left: 10px; /* Position the icon inside the textbox */
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #888;
+  }
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .table-responsive {
+      max-height: none; /* Remove the max-height for smaller screens */
+    }
+    
+    .table th, .table td {
+      font-size: 12px;
+    }
+    .search-container {
+      position: relative;
+      width: 80%; /* Adjust width to take up more space on smaller screens */
+      top: 0; /* Remove top offset for smaller screens */
+      margin-bottom: 20px; /* Add space between search and table */
+      left: 50px;
+    }
+
+    .btn {
+      font-size: 14px;
+    }
+  }
+
+  

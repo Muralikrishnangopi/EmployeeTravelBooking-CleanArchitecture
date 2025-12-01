@@ -1,0 +1,15 @@
+<div class="edit-container">
+    <div class="dialog">
+      <form [formGroup]="editForm" class="form-container">
+        <h3>Edit Department</h3>
+        <label>Department Name</label>
+        <input type="text" class="form-control" formControlName="DeptName" />
+        <small *ngIf="editForm.controls['DeptName']?.touched && editForm.controls['DeptName'].hasError('required')">Departname is required..</small>
+        <div class="actions">
+          <button class="btn btn-primary" [disabled]="editForm.invalid" (click)="onEdit()">Edit</button>
+          <button class="btn btn-danger" (click)="onCancel()">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  

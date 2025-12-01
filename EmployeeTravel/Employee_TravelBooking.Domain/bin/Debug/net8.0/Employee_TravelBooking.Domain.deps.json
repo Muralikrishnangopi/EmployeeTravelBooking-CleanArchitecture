@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Employee_TravelBooking.Domain/1.0.0": {
+        "runtime": {
+          "Employee_TravelBooking.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Employee_TravelBooking.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,139 @@
+/* General Styles */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f9;
+  color: #333;
+}
+
+.about-container {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 120px auto;
+  background-color: #fff;
+  box-shadow: 0 0px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+h1 {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  animation:colorChange 6s linear infinite
+}
+@keyframes colorChange{
+  0%{color:blue}
+  20% {
+    color: red
+  }
+  40% {
+    color: forestgreen
+  }
+  60% {
+    color: darkorange
+  }
+  80% {
+    color: lightyellow
+  }
+  100% {
+    color: blueviolet
+  }
+}
+
+h2 {
+  font-size: 28px;
+  margin-top: 40px;
+  color: #444;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #666;
+}
+
+/* Team Section */
+.team {
+  margin-top: 40px;
+}
+
+.team-members {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.team-member {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  width: 30%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+  .team-member img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+  }
+
+  .team-member h3 {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #333;
+  }
+
+  .team-member p {
+    font-size: 14px;
+    color: #555;
+  }
+
+  .team-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  }
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .about-container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .team-members {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-member {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .team-member {
+    width: 100%;
+  }
+
+    .team-member img {
+      width: 100px;
+      height: 100px;
+    }
+}

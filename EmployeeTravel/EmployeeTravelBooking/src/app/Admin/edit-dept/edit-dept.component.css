@@ -1,0 +1,112 @@
+.edit-container {
+    position: fixed;
+    display: flex;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* semi-transparent background */
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+  }
+  
+  .dialog {
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+    width: 400px; /* Default width */
+    max-width: 100%;
+    height: auto; /* Allow the height to adjust based on content */
+  }
+  
+  h3 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+  }
+  
+  .actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between; /* Space out buttons */
+  }
+  
+  button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  small {
+    color: red;
+    display: block;
+    margin-top: 5px;
+  }
+  
+  @media (max-width: 768px) {
+    .dialog {
+      width: 90%; /* Make dialog width responsive on smaller screens */
+      padding: 15px; /* Reduce padding for smaller screens */
+    }
+  
+    .actions {
+      flex-direction: column;
+      align-items: center;
+      gap: 10px; /* Space out buttons vertically */
+    }
+  
+    button {
+      width: 100%; /* Make buttons full width */
+    }
+  
+    h3 {
+      font-size: 18px;
+    }
+  
+    input {
+      padding: 8px;
+    }
+  
+    label {
+      font-size: 14px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .dialog {
+      width: 90%;
+      padding: 10px;
+    }
+  
+    h3 {
+      font-size: 16px;
+    }
+  
+    label {
+      font-size: 12px;
+    }
+  
+    input {
+      padding: 7px;
+    }
+  
+    button {
+      padding: 12px 20px;
+    }
+  }
+  
